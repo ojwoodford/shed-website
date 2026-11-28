@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 140" fill="none">
+  <!-- Concept 4: The A-Board & Kee-Klamp Railing Stamp (Inspired by IMG_5228) -->
+  <g transform="translate(16, 12)">
+    <!-- Green Tubular Kee-Klamp Railing Frame (from IMG_5228 walkway) -->
+    <rect x="4" y="6" width="100" height="104" rx="16" stroke="#1F4E3D" stroke-width="5" fill="#F6F5F0"/>
+    <!-- Kee-Klamp Pipe Joint Collars -->
+    <rect x="0" y="28" width="8" height="10" rx="2" fill="#1C201E"/>
+    <rect x="96" y="28" width="8" height="10" rx="2" fill="#1C201E"/>
+    <rect x="36" y="2" width="12" height="8" rx="2" fill="#1C201E"/>
+
+    <!-- Back Leg of Wooden A-Board -->
+    <path d="M58 20 L84 96" stroke="#D9A05B" stroke-width="7" stroke-linecap="round"/>
+    <line x1="56" y1="62" x2="74" y2="62" stroke="#C85A32" stroke-width="3.5"/>
+
+    <!-- Front Slate Signboard (tilted like IMG_5228) -->
+    <path d="M32 18 L72 22 L60 98 L20 94 Z" fill="#1C201E" stroke="#1C201E" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Chalk Lines & Iconic Arrow on Signboard -->
+    <line x1="35" y1="32" x2="62" y2="35" stroke="#F6F5F0" stroke-width="3" stroke-linecap="round"/>
+    <line x1="33" y1="43" x2="55" y2="45" stroke="#F6F5F0" stroke-width="3" stroke-linecap="round"/>
+    <line x1="31" y1="54" x2="58" y2="57" stroke="#D9A05B" stroke-width="3" stroke-linecap="round"/>
+    <!-- Chalk Arrow (pointing into the Shed door) -->
+    <path d="M29 74 Q42 75 52 78" stroke="#F6F5F0" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M46 72 L54 78 L45 83" stroke="#F6F5F0" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Wordmark -->
+  <g transform="translate(138, 22)">
+    <rect x="0" y="0" width="264" height="96" rx="8" fill="#1C201E"/>
+    <text x="20" y="34" font-family="system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="22" letter-spacing="2.5" fill="#F6F5F0">CAMDEN TOWN</text>
+    <text x="20" y="68" font-family="system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="32" letter-spacing="3" fill="#D9A05B">SHED</text>
+    <!-- Wayfinding Arrow matching the chalkboard sign -->
+    <path d="M148 56 L212 56" stroke="#F6F5F0" stroke-width="5" stroke-linecap="round"/>
+    <path d="M198 44 L215 56 L198 68" stroke="#F6F5F0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Bulkhead Light Badge on Right -->
+    <circle cx="238" cy="30" r="9" fill="#F6F5F0"/>
+    <path d="M229 30 A9 9 0 0 1 247 30 Z" fill="#C85A32"/>
+    <text x="20" y="85" font-family="ui-monospace, monospace" font-weight="600" font-size="9.5" letter-spacing="1.5" fill="#F6F5F0" opacity="0.75">MEZZANINE · MAIDEN LANE NW1 9BL</text>
+  </g>
+</svg>

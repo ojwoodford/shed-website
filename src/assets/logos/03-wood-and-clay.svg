@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 140" fill="none">
+  <!-- Concept 3: Wood, Clay & Community (The Shed Emblem) -->
+  <g transform="translate(16, 12)">
+    <!-- Pitched Shed / Skylight Silhouette (Left: Forest Green Woodshop, Right: Terracotta Clay Studio) -->
+    <path d="M56 8 L8 44 L8 108 L56 108 Z" fill="#1F4E3D"/>
+    <path d="M56 8 L104 44 L104 108 L56 108 Z" fill="#C85A32"/>
+    <path d="M56 8 L8 44 L8 108 L104 108 L104 44 Z" stroke="#1C201E" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Left Half: Circular Saw Blade / Wood Growth Rings -->
+    <path d="M56 38 A26 26 0 0 0 56 90" stroke="#D9A05B" stroke-width="4" fill="#F6F5F0"/>
+    <!-- Saw Teeth on Left Arc -->
+    <path d="M56 32 L50 38 M38 40 L37 48 M27 56 L31 63 M31 75 L38 79 M45 89 L56 90" stroke="#D9A05B" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Wood Ring Inner Arc -->
+    <path d="M56 50 A14 14 0 0 0 56 78" stroke="#1F4E3D" stroke-width="3" fill="none"/>
+
+    <!-- Right Half: Ceramic Vessel / Pottery Silhouette -->
+    <path d="M56 38 C70 38 66 48 74 56 C82 64 80 82 66 90 L56 90 Z" fill="#F6F5F0"/>
+    <!-- Clay Carving / Kiln Arch Detail -->
+    <path d="M56 54 C65 54 68 62 68 70 C68 77 63 82 56 82" stroke="#C85A32" stroke-width="3" fill="none"/>
+
+    <!-- Center Arbor / Connection Point -->
+    <circle cx="56" cy="64" r="5" fill="#1C201E"/>
+    <line x1="56" y1="8" x2="56" y2="108" stroke="#1C201E" stroke-width="3"/>
+  </g>
+
+  <!-- Wordmark -->
+  <g transform="translate(142, 28)">
+    <text x="0" y="24" font-family="system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="15" letter-spacing="3.5" fill="#C85A32">CAMDEN TOWN</text>
+    <text x="0" y="64" font-family="system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="44" letter-spacing="1" fill="#1C201E">SHED</text>
+    <rect x="132" y="34" width="128" height="30" rx="15" fill="#1F4E3D"/>
+    <text x="148" y="53" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="11" letter-spacing="1.5" fill="#F6F5F0">MAKE · MEND · MEET</text>
+    <text x="2" y="84" font-family="system-ui, -apple-system, sans-serif" font-weight="600" font-size="12" letter-spacing="0.5" fill="#6E7371">Woodworking &amp; Ceramics Workshop · Est. Camden NW1</text>
+  </g>
+</svg>

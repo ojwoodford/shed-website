@@ -1,0 +1,227 @@
+{% set d = section.data %}
+{% set isAlt = (loop.index % 2 == 0) %}
+
+<section
+  class="section section--{{ d.variant }}{% if isAlt %} section--alt{% endif %}"
+  {% if d.sectionId %}id="{{ d.sectionId }}"{% endif %}
+>
+  <div class="container">
+    {% if d.variant == "hero" %}
+      <div class="hero-header">
+        <h1 class="section-title section-title--hero">{{ d.title }}</h1>
+      </div>
+
+      <div class="split-grid split-grid--hero">
+        {% if d.image %}
+          <figure class="media-frame">
+            <img
+              src="{{ d.image.src }}"
+              width="{{ d.image.width }}"
+              height="{{ d.image.height }}"
+              alt="{{ d.image.alt }}"
+              fetchpriority="high"
+            >
+          </figure>
+        {% endif %}
+
+        <div class="hero-copy">
+          <div class="prose prose--lead">
+            {{ section.templateContent | safe }}
+          </div>
+
+          {% if d.notice %}
+            <aside class="notice-box" aria-label="Membership update">
+              {% if d.notice.badge %}
+                <span class="notice-box__badge">{{ d.notice.badge }}</span>
+              {% endif %}
+              <p class="notice-box__text">
+                {{ d.notice.text }}
+                {% if d.notice.linkHref and d.notice.linkLabel %}
+                  <a href="{{ d.notice.linkHref }}">{{ d.notice.linkLabel }}</a>
+                {% endif %}
+              </p>
+            </aside>
+          {% endif %}
+        </div>
+      </div>
+
+    {% elif d.variant == "prose" %}
+      <h2 class="section-title">{{ d.title }}</h2>
+
+      <div class="narrow-wrap">
+        <div class="prose">
+          {{ section.templateContent | safe }}
+        </div>
+
+        {% if d.video %}
+          <div class="embed-frame embed-frame--video">
+            <iframe
+              src="{{ d.video.embedUrl }}"
+              title="{{ d.video.title }}"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+            ></iframe>
+          </div>
+        {% endif %}
+      </div>
+
+    {% elif d.variant == "split" %}
+      <h2 class="section-title">{{ d.title }}</h2>
+
+      <div class="split-grid split-grid--feature">
+        {% if d.image %}
+          <figure class="media-frame media-frame--portrait">
+            <img
+              src="{{ d.image.src }}"
+              width="{{ d.image.width }}"
+              height="{{ d.image.height }}"
+              alt="{{ d.image.alt }}"
+              loading="lazy"
+            >
+          </figure>
+        {% endif %}
+
+        <div class="prose">
+          {{ section.templateContent | safe }}
+        </div>
+      </div>
+
+    {% elif d.variant == "gallery" %}
+      <h2 class="section-title">{{ d.title }}</h2>
+
+      {% if d.gallery %}
+        <div class="gallery-grid">
+          {% for item in d.gallery %}
+            <figure class="media-frame media-frame--gallery">
+              <img
+                src="{{ item.src }}"
+                width="{{ item.width }}"
+                height="{{ item.height }}"
+                alt="{{ item.alt }}"
+                loading="lazy"
+              >
+            </figure>
+          {% endfor %}
+        </div>
+      {% endif %}
+
+      <div class="social-callout">
+        {% if d.instagramCallout %}
+          <svg class="icon-inline" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path fill="currentColor" d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25zM12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
+          </svg>
+        {% endif %}
+        <div class="prose social-callout__text">
+          {{ section.templateContent | safe }}
+        </div>
+      </div>
+
+    {% elif d.variant == "donate" %}
+      <h2 class="section-title">{{ d.title }}</h2>
+
+      <div class="split-grid split-grid--donate">
+        <div class="donate-panel">
+          <div class="prose">
+            {{ section.templateContent | safe }}
+          </div>
+
+          {% if d.paypal %}
+            <form action="{{ d.paypal.actionUrl }}" method="post" target="_top" class="donate-form">
+              <input type="hidden" name="hosted_button_id" value="{{ d.paypal.hostedButtonId }}">
+              <button type="submit" class="btn btn--primary">
+                {{ d.paypal.buttonLabel }}
+              </button>
+            </form>
+          {% endif %}
+        </div>
+
+        {% if d.image %}
+          <figure class="media-frame media-frame--portrait">
+            <img
+              src="{{ d.image.src }}"
+              width="{{ d.image.width }}"
+              height="{{ d.image.height }}"
+              alt="{{ d.image.alt }}"
+              loading="lazy"
+            >
+          </figure>
+        {% endif %}
+      </div>
+
+    {% elif d.variant == "visit" %}
+      <h2 class="section-title">{{ d.title }}</h2>
+
+      <div class="narrow-wrap visit-intro">
+        <div class="prose">
+          {{ section.templateContent | safe }}
+        </div>
+      </div>
+
+      <div class="visit-info-grid">
+        <div class="visit-card">
+          <h3 class="visit-card__heading">Address</h3>
+          {% if d.address %}
+            <address class="visit-address">
+              {% for line in d.address %}
+                {{ line }}{% if not loop.last %}<br>{% endif %}
+              {% endfor %}
+            </address>
+          {% endif %}
+
+          {% if d.what3words %}
+            <p class="visit-w3w">
+              <a href="{{ d.what3words.url }}">{{ d.what3words.label }}</a> on what3words
+            </p>
+          {% endif %}
+        </div>
+
+        <div class="visit-card">
+          <h3 class="visit-card__heading">Getting Here</h3>
+          {% if d.directions %}
+            <div class="prose prose--compact">
+              {% for para in d.directions %}
+                <p>{{ para }}</p>
+              {% endfor %}
+            </div>
+          {% endif %}
+        </div>
+      </div>
+
+      <div class="visit-media-grid">
+        {% if d.map %}
+          <div class="embed-frame embed-frame--map">
+            <iframe
+              src="{{ d.map.embedUrl }}"
+              title="{{ d.map.title }}"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+        {% endif %}
+
+        {% if d.image %}
+          <figure class="media-frame media-frame--landscape">
+            <img
+              src="{{ d.image.src }}"
+              width="{{ d.image.width }}"
+              height="{{ d.image.height }}"
+              alt="{{ d.image.alt }}"
+              loading="lazy"
+            >
+          </figure>
+        {% endif %}
+      </div>
+
+    {% else %}
+      <h2 class="section-title">{{ d.title }}</h2>
+
+      <div class="narrow-wrap">
+        <div class="prose prose--centered">
+          {{ section.templateContent | safe }}
+        </div>
+      </div>
+    {% endif %}
+  </div>
+</section>

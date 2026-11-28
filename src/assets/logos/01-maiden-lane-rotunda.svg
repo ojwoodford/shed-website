@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 140" fill="none">
+  <!-- Concept 1: The Maiden Lane Rotunda & Shed -->
+  <!-- Icon Group -->
+  <g transform="translate(12, 10)">
+    <!-- Background Brick Paver Base Accent -->
+    <rect x="4" y="104" width="112" height="10" rx="2" fill="#C85A32"/>
+    
+    <!-- Left Cantilevered Terrace Wing (from IMG_5227 / IMG_5232) -->
+    <rect x="8" y="34" width="48" height="56" fill="#F6F5F0" stroke="#1C201E" stroke-width="3.5" stroke-linejoin="round"/>
+    <!-- Recessed Bays -->
+    <rect x="14" y="41" width="34" height="18" fill="#1C201E"/>
+    <rect x="14" y="66" width="34" height="18" fill="#1C201E"/>
+    <!-- Cantilevered Balcony Boxes -->
+    <rect x="22" y="48" width="22" height="11" fill="#F6F5F0" stroke="#1C201E" stroke-width="2.5"/>
+    <rect x="22" y="73" width="22" height="11" fill="#F6F5F0" stroke="#1C201E" stroke-width="2.5"/>
+    <!-- Pilotis Columns -->
+    <line x1="16" y1="90" x2="16" y2="104" stroke="#1C201E" stroke-width="5" stroke-linecap="round"/>
+    <line x1="36" y1="90" x2="36" y2="104" stroke="#1C201E" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Iconic Rounded Stair Tower (from IMG_5228) -->
+    <path d="M52 24 C52 13 108 13 108 24 L108 104 L52 104 Z" fill="#F6F5F0" stroke="#1C201E" stroke-width="3.5" stroke-linejoin="round"/>
+    
+    <!-- Curved Wire-Mesh Window Band on Rotunda -->
+    <path d="M52 38 C52 31 108 31 108 38 L108 76 C108 69 52 69 52 76 Z" fill="#1F4E3D" stroke="#1C201E" stroke-width="3"/>
+    <!-- Mesh Grid Lines -->
+    <line x1="66" y1="34" x2="66" y2="73" stroke="#F6F5F0" stroke-width="1.2" opacity="0.5"/>
+    <line x1="80" y1="33" x2="80" y2="72" stroke="#F6F5F0" stroke-width="1.5" opacity="0.7"/>
+    <line x1="94" y1="34" x2="94" y2="73" stroke="#F6F5F0" stroke-width="1.2" opacity="0.5"/>
+    <path d="M53 48 C65 43 95 43 107 48" stroke="#F6F5F0" stroke-width="1.2" opacity="0.5"/>
+    <path d="M53 60 C65 55 95 55 107 60" stroke="#F6F5F0" stroke-width="1.2" opacity="0.5"/>
+
+    <!-- Half-Dome Bulkhead Wall Light (IMG_5228 detail) -->
+    <circle cx="65" cy="89" r="5.5" fill="#F6F5F0" stroke="#1C201E" stroke-width="2.2"/>
+    <path d="M59.5 89 A5.5 5.5 0 0 1 70.5 89 Z" fill="#1C201E"/>
+
+    <!-- Entrance Door & Little A-Board Sign -->
+    <rect x="83" y="81" width="14" height="23" fill="#1F4E3D" stroke="#1C201E" stroke-width="2.5"/>
+    <path d="M72 104 L76 91 L80 104" stroke="#C85A32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Wordmark -->
+  <g transform="translate(144, 30)">
+    <text x="0" y="26" font-family="system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="28" letter-spacing="1.5" fill="#1C201E">CAMDEN TOWN</text>
+    <rect x="0" y="38" width="112" height="36" rx="4" fill="#1F4E3D"/>
+    <text x="12" y="64" font-family="system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="27" letter-spacing="3" fill="#F6F5F0">SHED</text>
+    <!-- Terracotta Tagline Pill -->
+    <circle cx="128" cy="56" r="4" fill="#C85A32"/>
+    <text x="140" y="53" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-weight="700" font-size="10.5" letter-spacing="1.2" fill="#1C201E">COMMUNITY WORKSHOP</text>
+    <text x="140" y="67" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-weight="600" font-size="10" letter-spacing="1" fill="#C85A32">MAIDEN LANE · NW1</text>
+  </g>
+</svg>

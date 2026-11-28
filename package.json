@@ -1,0 +1,14 @@
+{
+  "name": "camden-town-shed-website",
+  "version": "1.0.0",
+  "description": "Camden Town Shed website — content separated from style, built with Eleventy",
+  "type": "module",
+  "scripts": {
+    "dev": "eleventy --serve",
+    "build": "eleventy",
+    "clean": "rm -rf _site"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.0.0"
+  }
+}

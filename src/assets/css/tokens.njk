@@ -1,0 +1,26 @@
+---
+permalink: /assets/css/tokens.css
+---
+/* Generated automatically from src/_data/theme.json — edit theme.json to restyle colours, fonts, and media */
+:root {
+  --color-bg: {{ theme.colors.background }};
+  --color-surface-alt: {{ theme.colors.surfaceAlt }};
+  --color-surface-inverted: {{ theme.colors.surfaceInverted }};
+  --color-text: {{ theme.colors.text }};
+  --color-text-muted: {{ theme.colors.textMuted }};
+  --color-text-inverted: {{ theme.colors.textInverted }};
+  --color-accent: {{ theme.colors.accent }};
+  --color-accent-hover: {{ theme.colors.accentHover }};
+  --color-accent-contrast: {{ theme.colors.accentContrast }};
+  --color-border: {{ theme.colors.border }};
+  --color-border-subtle: {{ theme.colors.borderSubtle }};
+
+  --font-heading: {{ theme.typography.fontHeading | safe }};
+  --font-body: {{ theme.typography.fontBody | safe }};
+  --font-mono: {{ theme.typography.fontMono | safe }};
+  --heading-tracking: {{ theme.typography.headingTracking }};
+  --body-line-height: {{ theme.typography.bodyLineHeight }};
+
+  --radius-base: {{ theme.media.borderRadius }};
+  --photo-filter: {% if theme.media.grayscalePhotos %}grayscale(100%){% else %}none{% endif %};
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Camden Town Shed",
+  "title": "Woodworking and clay kiln — Camden Town Shed",
+  "description": "A volunteer-run community workshop in Camden Town offering a fully equipped woodworking shop and clay room with a kiln.",
+  "url": "https://www.camdentownshed.org",
+  "charityNumber": "1201864",
+  "charityType": "Charitable Incorporated Organisation",
+  "email": "info@camdentownshed.org",
+  "referralsEmail": "referrals@camdentownshed.org",
+  "phone": "07757 024749",
+  "phoneHref": "+447757024749",
+  "phoneContactName": "Mike",
+  "instagramHandle": "@CamdenTownShed",
+  "instagramUrl": "https://www.instagram.com/camdentownshed/",
+  "ukmsaUrl": "https://menssheds.org.uk/",
+  "navigation": [
+    { "label": "Who We Are", "href": "#who-we-are" },
+    { "label": "What We Do", "href": "#what-we-do" },
+    { "label": "Gallery", "href": "#gallery" },
+    { "label": "Donations", "href": "#donations" },
+    { "label": "Visit", "href": "#visit-us" },
+    { "label": "Contact", "href": "#contact-us" }
+  ]
+}

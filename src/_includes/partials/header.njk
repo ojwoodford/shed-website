@@ -1,0 +1,43 @@
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a href="#top" class="brand" aria-label="{{ site.name }} — Home">
+      {% if theme.logo.mode == "image" %}
+        <img
+          src="{{ theme.logo.src }}"
+          alt="{{ theme.logo.alt or site.name }}"
+          class="brand-logo{% if theme.logo.monochromeFilter %} brand-logo--mono{% endif %}"
+        >
+      {% else %}
+        <span class="brand-wordmark">
+          <span class="brand-wordmark__primary">{{ theme.logo.wordmarkPrimary or site.name }}</span>
+          {% if theme.logo.showTagline and theme.logo.wordmarkTagline %}
+            <span class="brand-wordmark__tagline">{{ theme.logo.wordmarkTagline }}</span>
+          {% endif %}
+        </span>
+      {% endif %}
+    </a>
+
+    <button
+      type="button"
+      class="nav-toggle"
+      id="nav-toggle"
+      aria-label="Open navigation menu"
+      aria-expanded="false"
+      aria-controls="site-nav"
+    >
+      <span class="nav-toggle__bar" aria-hidden="true"></span>
+      <span class="nav-toggle__bar" aria-hidden="true"></span>
+      <span class="nav-toggle__bar" aria-hidden="true"></span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Primary">
+      <ul class="site-nav__list">
+        {% for item in site.navigation %}
+          <li class="site-nav__item">
+            <a class="site-nav__link" href="{{ item.href }}">{{ item.label }}</a>
+          </li>
+        {% endfor %}
+      </ul>
+    </nav>
+  </div>
+</header>

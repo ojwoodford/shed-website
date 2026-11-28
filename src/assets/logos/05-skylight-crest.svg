@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 140" fill="none">
+  <!-- Concept 5: Skylight & Workbench (Courtyard Atrium + Craft Tools) -->
+  <g transform="translate(16, 14)">
+    <!-- Twin Pitched Courtyard Skylights (from IMG_5229 background) -->
+    <path d="M4 44 L30 16 L56 44 L82 16 L108 44" stroke="#1C201E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="#F6F5F0"/>
+    <!-- Skylight Glazing Bars -->
+    <line x1="30" y1="16" x2="30" y2="44" stroke="#1F4E3D" stroke-width="2.5"/>
+    <line x1="82" y1="16" x2="82" y2="44" stroke="#1F4E3D" stroke-width="2.5"/>
+    <line x1="17" y1="30" x2="43" y2="30" stroke="#1F4E3D" stroke-width="2"/>
+    <line x1="69" y1="30" x2="95" y2="30" stroke="#1F4E3D" stroke-width="2"/>
+
+    <!-- Main Workshop Body -->
+    <rect x="8" y="44" width="96" height="62" fill="#1F4E3D" stroke="#1C201E" stroke-width="4" stroke-linejoin="round"/>
+    
+    <!-- Crossed Woodworking Chisel & Potter's Rib / Mallet Inside -->
+    <!-- Wood Beam / Workbench Top -->
+    <rect x="20" y="84" width="72" height="10" rx="2" fill="#D9A05B" stroke="#1C201E" stroke-width="2.5"/>
+    <!-- Chisel / Tenon Saw Silhouette -->
+    <rect x="30" y="54" width="16" height="30" rx="2" fill="#F6F5F0" stroke="#1C201E" stroke-width="2.5"/>
+    <line x1="38" y1="54" x2="38" y2="66" stroke="#1C201E" stroke-width="2.5"/>
+    <!-- Ceramic Bowl on Wheel -->
+    <path d="M56 60 L86 60 C86 74 79 84 71 84 C63 84 56 74 56 60 Z" fill="#C85A32" stroke="#1C201E" stroke-width="2.5"/>
+  </g>
+
+  <!-- Wordmark -->
+  <g transform="translate(142, 26)">
+    <text x="0" y="30" font-family="system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="31" letter-spacing="0.5" fill="#1C201E">Camden Town</text>
+    <text x="0" y="66" font-family="system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="34" letter-spacing="0.5" fill="#1F4E3D">Shed.</text>
+    <!-- Pill tags for core activities -->
+    <rect x="108" y="44" width="72" height="24" rx="12" fill="#D9A05B"/>
+    <text x="119" y="60" font-family="system-ui, sans-serif" font-weight="800" font-size="11" letter-spacing="1" fill="#1C201E">WOOD</text>
+    <rect x="186" y="44" width="68" height="24" rx="12" fill="#C85A32"/>
+    <text x="201" y="60" font-family="system-ui, sans-serif" font-weight="800" font-size="11" letter-spacing="1" fill="#F6F5F0">CLAY</text>
+    <text x="2" y="86" font-family="ui-monospace, monospace" font-weight="600" font-size="10.5" letter-spacing="1" fill="#6E7371">COMMUNITY WORKSHOP FOR THE OVER 40s</text>
+  </g>
+</svg>

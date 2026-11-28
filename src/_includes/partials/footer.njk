@@ -1,0 +1,22 @@
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-meta">
+      <p class="footer-title">{{ site.name }}</p>
+      <p class="footer-charity">{{ site.charityType }}: {{ site.charityNumber }}</p>
+    </div>
+
+    <div class="footer-affiliation">
+      <a href="{{ site.ukmsaUrl }}" class="ukmsa-link" title="Visit the UK Men's Sheds Association website">
+        <img
+          src="/assets/logos/ukmsa.svg"
+          alt="UK Men's Sheds Association"
+          width="42"
+          height="64"
+          class="ukmsa-logo{% if theme.media.monochromePartnerLogos %} ukmsa-logo--mono{% endif %}"
+          loading="lazy"
+        >
+        <span class="ukmsa-link__text">Proud founding member of the<br>UK Men's Sheds movement</span>
+      </a>
+    </div>
+  </div>
+</footer>
