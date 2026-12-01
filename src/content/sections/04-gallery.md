@@ -1,8 +1,9 @@
 ---
 title: "Gallery"
 sectionId: "gallery"
+pageGroup: "gallery"
 variant: "gallery"
-order: 4
+order: 1
 gallery:
   - src: "/assets/images/photo-man-mosaic.jpg"
     width: 690
