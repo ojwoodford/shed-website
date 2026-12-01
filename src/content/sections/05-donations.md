@@ -1,8 +1,9 @@
 ---
 title: "Donations"
 sectionId: "donations"
+pageGroup: "donations"
 variant: "donate"
-order: 5
+order: 1
 paypal:
   actionUrl: "https://www.paypal.com/donate"
   hostedButtonId: "A4HQR6UPTXR2U"

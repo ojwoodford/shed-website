@@ -14,11 +14,9 @@
   "instagramUrl": "https://www.instagram.com/camdentownshed/",
   "ukmsaUrl": "https://menssheds.org.uk/",
   "navigation": [
-    { "label": "Who We Are", "href": "#who-we-are" },
-    { "label": "What We Do", "href": "#what-we-do" },
-    { "label": "Gallery", "href": "#gallery" },
-    { "label": "Donations", "href": "#donations" },
-    { "label": "Visit", "href": "#visit-us" },
-    { "label": "Contact", "href": "#contact-us" }
+    { "label": "About Us", "href": "/" },
+    { "label": "Gallery", "href": "/gallery/" },
+    { "label": "Donations", "href": "/donations/" },
+    { "label": "Contact", "href": "/contact/" }
   ]
 }

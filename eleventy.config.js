@@ -10,11 +10,16 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/assets/js");
   eleventyConfig.addPassthroughCopy("src/assets/css/main.css");
 
-  // Ordered collection of page sections from pure Markdown files
+  // Ordered collection of all content sections
   eleventyConfig.addCollection("sections", function (collectionApi) {
     return collectionApi
       .getFilteredByGlob("src/content/sections/*.md")
       .sort((a, b) => (a.data.order || 0) - (b.data.order || 0));
+  });
+
+  // Filter sections belonging to a specific page
+  eleventyConfig.addFilter("byPageGroup", function (sections, group) {
+    return (sections || []).filter((item) => item.data.pageGroup === group);
   });
 
   return {

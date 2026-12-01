@@ -1,5 +1,6 @@
 {% set d = section.data %}
 {% set isAlt = (loop.index % 2 == 0) %}
+{% set headingTag = "h1" if loop.first else "h2" %}
 
 <section
   class="section section--{{ d.variant }}{% if isAlt %} section--alt{% endif %}"
@@ -8,7 +9,7 @@
   <div class="container">
     {% if d.variant == "hero" %}
       <div class="hero-header">
-        <h1 class="section-title section-title--hero">{{ d.title }}</h1>
+        <{{ headingTag }} class="section-title section-title--hero">{{ d.title }}</{{ headingTag }}>
       </div>
 
       <div class="split-grid split-grid--hero">
@@ -46,7 +47,7 @@
       </div>
 
     {% elif d.variant == "prose" %}
-      <h2 class="section-title">{{ d.title }}</h2>
+      <{{ headingTag }} class="section-title">{{ d.title }}</{{ headingTag }}>
 
       <div class="narrow-wrap">
         <div class="prose">
@@ -67,7 +68,7 @@
       </div>
 
     {% elif d.variant == "split" %}
-      <h2 class="section-title">{{ d.title }}</h2>
+      <{{ headingTag }} class="section-title">{{ d.title }}</{{ headingTag }}>
 
       <div class="split-grid split-grid--feature">
         {% if d.image %}
@@ -88,7 +89,7 @@
       </div>
 
     {% elif d.variant == "gallery" %}
-      <h2 class="section-title">{{ d.title }}</h2>
+      <{{ headingTag }} class="section-title">{{ d.title }}</{{ headingTag }}>
 
       {% if d.gallery %}
         <div class="gallery-grid">
@@ -118,7 +119,7 @@
       </div>
 
     {% elif d.variant == "donate" %}
-      <h2 class="section-title">{{ d.title }}</h2>
+      <{{ headingTag }} class="section-title">{{ d.title }}</{{ headingTag }}>
 
       <div class="split-grid split-grid--donate">
         <div class="donate-panel">
@@ -150,7 +151,7 @@
       </div>
 
     {% elif d.variant == "visit" %}
-      <h2 class="section-title">{{ d.title }}</h2>
+      <{{ headingTag }} class="section-title">{{ d.title }}</{{ headingTag }}>
 
       <div class="narrow-wrap visit-intro">
         <div class="prose">
@@ -215,7 +216,7 @@
       </div>
 
     {% else %}
-      <h2 class="section-title">{{ d.title }}</h2>
+      <{{ headingTag }} class="section-title">{{ d.title }}</{{ headingTag }}>
 
       <div class="narrow-wrap">
         <div class="prose prose--centered">

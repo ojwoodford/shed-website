@@ -1,6 +1,7 @@
 ---
 title: "Who We Are"
 sectionId: "who-we-are"
+pageGroup: "about"
 variant: "prose"
 order: 2
 video:

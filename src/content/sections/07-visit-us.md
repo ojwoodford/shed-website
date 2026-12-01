@@ -1,8 +1,9 @@
 ---
 title: "Visit us"
 sectionId: "visit-us"
+pageGroup: "contact"
 variant: "visit"
-order: 6
+order: 2
 address:
   - "Maiden Lane Community Centre"
   - "St. Paul's Crescent"

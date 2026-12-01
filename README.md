@@ -25,7 +25,8 @@ npm run build
 
 | Concern | Where it lives | Notes |
 | :--- | :--- | :--- |
-| **Page Content** | `src/content/sections/*.md` | Plain Markdown files + clean YAML frontmatter (ordered `01-welcome.md` to `07-contact-us.md`). No styling or colours here. |
+| **Pages** | `src/content/pages/*.md` | Defines top-level routes: About Us (`/`), Gallery (`/gallery/`), Donations (`/donations/`), and Contact (`/contact/`). |
+| **Section Content** | `src/content/sections/*.md` | Plain Markdown files + clean YAML frontmatter (`pageGroup` + `order`). No styling or colours here. |
 | **Site Details & Nav** | `src/_data/site.json` | Charity number, contact emails/phone, social URLs, and navigation links. |
 | **Colours, Fonts & Logo** | `src/_data/theme.json` | Single source of truth for palette tokens, font stacks, photo filters, border radius, and active logo. |
 | **Generated CSS Tokens** | `src/assets/css/tokens.njk` | Automatically compiles `theme.json` into `/assets/css/tokens.css` (`:root` CSS custom properties). |

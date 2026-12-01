@@ -1,0 +1,8 @@
+---
+layout: layouts/base.njk
+---
+
+{% set pageSections = collections.sections | byPageGroup(pageGroup) %}
+{% for section in pageSections %}
+  {% include "partials/section.njk" %}
+{% endfor %}
