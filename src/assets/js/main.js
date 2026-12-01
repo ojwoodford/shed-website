@@ -1,4 +1,16 @@
 document.addEventListener("DOMContentLoaded", () => {
+  // When viewing built files directly from disk (file://), resolve directory links (./, ../, ./gallery/) to index.html
+  if (window.location.protocol === "file:") {
+    document.querySelectorAll("a[href]").forEach((link) => {
+      const href = link.getAttribute("href");
+      if (!href || /^(https?:|mailto:|tel:|#)/i.test(href)) return;
+      const [pathPart, hashPart] = href.split("#");
+      if (pathPart.endsWith("/")) {
+        link.setAttribute("href", `${pathPart}index.html${hashPart ? "#" + hashPart : ""}`);
+      }
+    });
+  }
+
   const toggle = document.getElementById("nav-toggle");
   const nav = document.getElementById("site-nav");
 
