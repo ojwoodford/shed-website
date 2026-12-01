@@ -5,18 +5,26 @@
       <p class="footer-charity">{{ site.charityType }}: {{ site.charityNumber }}</p>
     </div>
 
-    <div class="footer-affiliation">
-      <a href="{{ site.ukmsaUrl }}" class="ukmsa-link" title="Visit the UK Men's Sheds Association website">
-        <img
-          src="/assets/logos/ukmsa.svg"
-          alt="UK Men's Sheds Association"
-          width="42"
-          height="64"
-          class="ukmsa-logo{% if theme.media.monochromePartnerLogos %} ukmsa-logo--mono{% endif %}"
-          loading="lazy"
-        >
-        <span class="ukmsa-link__text">Proud founding member of the<br>UK Men's Sheds movement</span>
-      </a>
-    </div>
+    {% if site.footerBadges %}
+      <div class="footer-badges">
+        {% for badge in site.footerBadges %}
+          <a href="{{ badge.url }}" class="footer-badge" title="{{ badge.title }}">
+            <img
+              src="{{ badge.logoSrc }}"
+              alt="{{ badge.logoAlt }}"
+              width="{{ badge.logoWidth }}"
+              height="{{ badge.logoHeight }}"
+              class="footer-badge__logo{% if theme.media.monochromePartnerLogos %} footer-badge__logo--mono-{{ badge.monoMode or 'tonal' }}{% else %} footer-badge__logo--color{% endif %}"
+              loading="lazy"
+            >
+            <span class="footer-badge__text">
+              {% for line in badge.lines %}
+                {{ line }}{% if not loop.last %}<br>{% endif %}
+              {% endfor %}
+            </span>
+          </a>
+        {% endfor %}
+      </div>
+    {% endif %}
   </div>
 </footer>

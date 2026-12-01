@@ -1,5 +1,5 @@
 ---
-title: "Visit us"
+title: "Visit Us"
 sectionId: "visit-us"
 pageGroup: "contact"
 variant: "visit"

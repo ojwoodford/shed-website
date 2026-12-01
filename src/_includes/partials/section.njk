@@ -215,6 +215,29 @@
         {% endif %}
       </div>
 
+    {% elif d.variant == "recognition" %}
+      <{{ headingTag }} class="section-title">{{ d.title }}</{{ headingTag }}>
+
+      <div class="recognition-card">
+        {% if d.emblem %}
+          <div class="recognition-card__emblem">
+            {% if d.emblem.url %}<a href="{{ d.emblem.url }}" class="recognition-card__emblem-link">{% endif %}
+              <img
+                src="{{ d.emblem.src }}"
+                width="{{ d.emblem.width }}"
+                height="{{ d.emblem.height }}"
+                alt="{{ d.emblem.alt }}"
+                loading="lazy"
+              >
+            {% if d.emblem.url %}</a>{% endif %}
+          </div>
+        {% endif %}
+
+        <div class="prose recognition-card__body">
+          {{ section.templateContent | safe }}
+        </div>
+      </div>
+
     {% else %}
       <{{ headingTag }} class="section-title">{{ d.title }}</{{ headingTag }}>
 
