@@ -1,5 +1,5 @@
 ---
-title: "Contact us"
+title: "Contact Us"
 sectionId: "contact-us"
 pageGroup: "contact"
 variant: "contact"

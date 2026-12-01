@@ -13,10 +13,41 @@
   "instagramHandle": "@CamdenTownShed",
   "instagramUrl": "https://www.instagram.com/camdentownshed/",
   "ukmsaUrl": "https://menssheds.org.uk/",
+  "kavsUrl": "https://kavs.dcms.gov.uk/",
   "navigation": [
     { "label": "About Us", "href": "/" },
     { "label": "Gallery", "href": "/gallery/" },
     { "label": "Donations", "href": "/donations/" },
     { "label": "Contact", "href": "/contact/" }
+  ],
+  "footerBadges": [
+    {
+      "id": "kings-award",
+      "url": "https://kavs.dcms.gov.uk/",
+      "title": "Learn more about The King's Award for Voluntary Service",
+      "logoSrc": "/assets/logos/kings-award.png",
+      "logoAlt": "The King's Award for Voluntary Service emblem",
+      "logoWidth": 290,
+      "logoHeight": 344,
+      "monoMode": "silhouette",
+      "lines": [
+        "Proud recipient of The King's",
+        "Award for Voluntary Service"
+      ]
+    },
+    {
+      "id": "ukmsa",
+      "url": "https://menssheds.org.uk/",
+      "title": "Visit the UK Men's Sheds Association website",
+      "logoSrc": "/assets/logos/ukmsa.svg",
+      "logoAlt": "UK Men's Sheds Association",
+      "logoWidth": 42,
+      "logoHeight": 64,
+      "monoMode": "tonal",
+      "lines": [
+        "Proud founding member of the",
+        "UK Men's Sheds movement"
+      ]
+    }
   ]
 }

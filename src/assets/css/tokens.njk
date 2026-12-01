@@ -23,4 +23,5 @@ permalink: /assets/css/tokens.css
 
   --radius-base: {{ theme.media.borderRadius }};
   --photo-filter: {% if theme.media.grayscalePhotos %}grayscale(100%){% else %}none{% endif %};
+  --emblem-filter: {% if theme.media.monochromePartnerLogos %}grayscale(100%) contrast(125%){% else %}none{% endif %};
 }

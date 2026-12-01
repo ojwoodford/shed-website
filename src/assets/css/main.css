@@ -645,6 +645,55 @@ img {
 }
 
 /* ==========================================================================
+   Recognition / Award Section
+   ========================================================================== */
+
+.recognition-card {
+  max-width: 52rem;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(1.5rem, 3.5vw, 2.5rem);
+  padding: clamp(1.5rem, 3.5vw, 2.5rem);
+  background-color: var(--color-bg);
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-base);
+}
+
+@media (min-width: 700px) {
+  .recognition-card {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+.recognition-card__emblem {
+  flex-shrink: 0;
+  width: clamp(9.5rem, 20vw, 11.5rem);
+}
+
+.recognition-card__emblem-link {
+  display: block;
+}
+
+.recognition-card__emblem-link:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
+}
+
+.recognition-card__emblem img {
+  width: 100%;
+  height: auto;
+  filter: var(--emblem-filter);
+}
+
+.recognition-card__body {
+  flex: 1;
+  min-width: 0;
+}
+
+/* ==========================================================================
    Footer
    ========================================================================== */
 
@@ -658,12 +707,18 @@ img {
 .footer-inner {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
+  align-items: stretch;
   justify-content: space-between;
   gap: 1.5rem;
 }
 
-@media (min-width: 680px) {
+@media (min-width: 600px) {
+  .footer-inner {
+    align-items: flex-start;
+  }
+}
+
+@media (min-width: 960px) {
   .footer-inner {
     flex-direction: row;
     align-items: center;
@@ -688,35 +743,66 @@ img {
   opacity: 0.82;
 }
 
-.ukmsa-link {
+.footer-badges {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+@media (min-width: 600px) {
+  .footer-badges {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: stretch;
+    gap: 1rem;
+  }
+}
+
+.footer-badge {
   display: inline-flex;
   align-items: center;
   gap: 0.85rem;
   color: var(--color-text-inverted);
   text-decoration: none;
-  padding: 0.5rem 0.75rem;
+  padding: 0.55rem 0.85rem;
   border: 1px solid color-mix(in srgb, var(--color-text-inverted) 30%, transparent);
   border-radius: var(--radius-base);
   transition: background-color 0.15s ease, border-color 0.15s ease;
 }
 
-.ukmsa-link:hover,
-.ukmsa-link:focus-visible {
+.footer-badge:hover,
+.footer-badge:focus-visible {
   border-color: var(--color-text-inverted);
   background-color: color-mix(in srgb, var(--color-text-inverted) 10%, transparent);
 }
 
-.ukmsa-logo {
-  width: 2.25rem;
-  height: auto;
+.footer-badge:focus-visible {
+  outline: 2px solid var(--color-text-inverted);
+  outline-offset: 2px;
+}
+
+.footer-badge__logo {
+  height: 3.1rem;
+  width: auto;
   flex-shrink: 0;
+  object-fit: contain;
 }
 
-.ukmsa-logo--mono {
-  filter: grayscale(100%) brightness(1.8);
+.footer-badge__logo--mono-silhouette {
+  filter: brightness(0) invert(1);
 }
 
-.ukmsa-link__text {
+.footer-badge__logo--mono-tonal {
+  filter: grayscale(100%) brightness(1.85);
+}
+
+.footer-badge__logo--color {
+  background-color: #ffffff;
+  padding: 0.25rem;
+  border-radius: 2px;
+}
+
+.footer-badge__text {
   font-size: 0.82rem;
   line-height: 1.35;
 }
