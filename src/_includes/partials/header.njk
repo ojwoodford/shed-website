@@ -8,6 +8,16 @@
           class="brand-logo{% if theme.logo.monochromeFilter %} brand-logo--mono{% endif %}"
         >
       {% else %}
+        {% if theme.logo.iconSrc %}
+          <img
+            src="{{ theme.logo.iconSrc }}"
+            alt=""
+            width="{{ theme.logo.iconWidth or 220 }}"
+            height="{{ theme.logo.iconHeight or 136 }}"
+            class="brand-icon{% if theme.logo.monochromeFilter %} brand-logo--mono{% endif %}"
+            aria-hidden="true"
+          >
+        {% endif %}
         <span class="brand-wordmark">
           <span class="brand-wordmark__primary">{{ theme.logo.wordmarkPrimary or site.name }}</span>
           {% if theme.logo.showTagline and theme.logo.wordmarkTagline %}

@@ -1,8 +1,21 @@
 <footer class="site-footer">
   <div class="container footer-inner">
-    <div class="footer-meta">
-      <p class="footer-title">{{ site.name }}</p>
-      <p class="footer-charity">{{ site.charityType }}: {{ site.charityNumber }}</p>
+    <div class="footer-brand">
+      {% if theme.logo.iconSrc %}
+        <img
+          src="{{ theme.logo.iconSrc }}"
+          alt=""
+          width="{{ theme.logo.iconWidth or 220 }}"
+          height="{{ theme.logo.iconHeight or 136 }}"
+          class="footer-icon"
+          loading="lazy"
+          aria-hidden="true"
+        >
+      {% endif %}
+      <div class="footer-meta">
+        <p class="footer-title">{{ site.name }}</p>
+        <p class="footer-charity">{{ site.charityType }}: {{ site.charityNumber }}</p>
+      </div>
     </div>
 
     {% if site.footerBadges %}
