@@ -21,7 +21,11 @@
         <span class="brand-wordmark">
           <span class="brand-wordmark__primary">{{ theme.logo.wordmarkPrimary or site.name }}</span>
           {% if theme.logo.showTagline and theme.logo.wordmarkTagline %}
-            <span class="brand-wordmark__tagline">{{ theme.logo.wordmarkTagline }}</span>
+            <span class="brand-wordmark__tagline">
+              {%- for part in theme.logo.wordmarkTagline.split(" ") -%}
+                <span>{{ part }}</span>{% if not loop.last %} {% endif %}
+              {%- endfor -%}
+            </span>
           {% endif %}
         </span>
       {% endif %}

@@ -142,8 +142,7 @@ img {
 }
 
 .brand-wordmark {
-  display: flex;
-  flex-direction: column;
+  display: inline-grid;
   gap: 0.1rem;
   min-width: 0;
   font-size: clamp(1.15rem, 1rem + 0.7vw, 1.5rem);
@@ -159,11 +158,17 @@ img {
 }
 
 .brand-wordmark__tagline {
+  display: flex;
+  justify-content: space-between;
+  width: 0;
+  min-width: 100%;
+  padding-left: 0.08em;
+  padding-right: 0.02em;
   font-family: var(--font-mono);
-  font-size: 0.5em;
+  font-size: 0.485em;
   letter-spacing: 0;
-  word-spacing: -0.12em;
   text-transform: uppercase;
+  white-space: nowrap;
   color: var(--color-text-muted);
 }
 
