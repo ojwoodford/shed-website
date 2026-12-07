@@ -234,6 +234,7 @@ img {
   letter-spacing: 0.01em;
   color: var(--color-text);
   text-decoration: none;
+  white-space: nowrap;
   padding: 0.65rem 0.85rem;
   border-radius: var(--radius-base);
   transition: background-color 0.15s ease, color 0.15s ease;
@@ -255,8 +256,8 @@ img {
   outline-offset: 2px;
 }
 
-/* Mobile / Compact Viewport Drawer (< 880px) */
-@media (max-width: 879px) {
+/* Mobile / Compact Viewport Drawer (< 920px) */
+@media (max-width: 919px) {
   .site-nav {
     display: none;
     position: absolute;
@@ -282,8 +283,8 @@ img {
   }
 }
 
-/* Desktop Horizontal Navigation (>= 880px) */
-@media (min-width: 880px) {
+/* Desktop Horizontal Navigation (>= 920px) */
+@media (min-width: 920px) {
   .nav-toggle {
     display: none;
   }
@@ -296,6 +297,10 @@ img {
     display: flex;
     align-items: center;
     gap: 0.25rem;
+  }
+
+  .site-nav__link {
+    padding: 0.65rem clamp(0.6rem, 1vw, 0.85rem);
   }
 }
 
@@ -700,8 +705,11 @@ img {
 }
 
 .recognition-card__emblem img {
-  width: 100%;
+  width: auto;
+  max-width: 100%;
+  max-height: 13.75rem;
   height: auto;
+  margin-inline: auto;
   filter: var(--emblem-filter);
 }
 

@@ -17,6 +17,7 @@
   "navigation": [
     { "label": "About Us", "href": "/" },
     { "label": "Gallery", "href": "/gallery/" },
+    { "label": "Our Story", "href": "/our-story/" },
     { "label": "Donations", "href": "/donations/" },
     { "label": "Contact", "href": "/contact/" }
   ],

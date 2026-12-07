@@ -25,7 +25,7 @@ npm run build
 
 | Concern | Where it lives | Notes |
 | :--- | :--- | :--- |
-| **Pages** | `src/content/pages/*.md` | Defines top-level routes: About Us (`/`), Gallery (`/gallery/`), Donations (`/donations/`), and Contact (`/contact/`). |
+| **Pages** | `src/content/pages/*.md` | Defines top-level routes: About Us (`/`), Gallery (`/gallery/`), Our Story (`/our-story/`), Donations (`/donations/`), and Contact (`/contact/`). |
 | **Section Content** | `src/content/sections/*.md` | Plain Markdown files + clean YAML frontmatter (`pageGroup` + `order`). No styling or colours here. |
 | **Site Details & Nav** | `src/_data/site.json` | Charity number, contact emails/phone, social URLs, and navigation links. |
 | **Colours, Fonts & Logo** | `src/_data/theme.json` | Single source of truth for palette tokens, font stacks, photo filters, border radius, and active logo. |

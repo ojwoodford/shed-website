@@ -44,7 +44,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // Reset mobile menu state if viewport resizes to desktop width
   window.addEventListener("resize", () => {
-    if (window.innerWidth >= 880 && toggle.getAttribute("aria-expanded") === "true") {
+    if (window.innerWidth >= 920 && toggle.getAttribute("aria-expanded") === "true") {
       setMenuOpen(false);
     }
   });
