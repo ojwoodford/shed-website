@@ -3,7 +3,7 @@
   "logo": {
     "mode": "wordmark",
     "iconSrc": "/assets/logos/cts-logo.svg",
-    "iconWidth": 194,
+    "iconWidth": 191,
     "iconHeight": 136,
     "wordmarkPrimary": "Camden Town Shed",
     "wordmarkTagline": "Woodworking · Ceramics · Community",
@@ -34,6 +34,7 @@
   },
   "media": {
     "grayscalePhotos": false,
+    "monochromeSectionEmblems": false,
     "monochromePartnerLogos": true,
     "borderRadius": "0px"
   }
